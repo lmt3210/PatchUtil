@@ -1,0 +1,446 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4619DC882EC7F94E00B8A9C4 /* AboutWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC852EC7F94E00B8A9C4 /* AboutWindow.xib */; };
+		4619DC892EC7F94E00B8A9C4 /* AboutWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 4619DC872EC7F94E00B8A9C4 /* AboutWindowController.m */; };
+		4619DC8C2EC7F97A00B8A9C4 /* Credits.html in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC8B2EC7F97A00B8A9C4 /* Credits.html */; };
+		4619DC9A2EC89F0F00B8A9C4 /* jdtools in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC992EC89F0F00B8A9C4 /* jdtools */; };
+		4619DC9B2EC89F0F00B8A9C4 /* d50binsyx in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC982EC89F0F00B8A9C4 /* d50binsyx */; };
+		4619DCA62ECA6C6D00B8A9C4 /* icon_16x16@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC9D2ECA6C6D00B8A9C4 /* icon_16x16@2x.png */; };
+		4619DCA72ECA6C6D00B8A9C4 /* icon_256x256.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DCA22ECA6C6D00B8A9C4 /* icon_256x256.png */; };
+		4619DCA82ECA6C6D00B8A9C4 /* icon_32x32.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC9E2ECA6C6D00B8A9C4 /* icon_32x32.png */; };
+		4619DCA92ECA6C6D00B8A9C4 /* icon_16x16.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC9C2ECA6C6D00B8A9C4 /* icon_16x16.png */; };
+		4619DCAA2ECA6C6D00B8A9C4 /* icon_128x128@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DCA12ECA6C6D00B8A9C4 /* icon_128x128@2x.png */; };
+		4619DCAB2ECA6C6D00B8A9C4 /* icon_256x256@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DCA32ECA6C6D00B8A9C4 /* icon_256x256@2x.png */; };
+		4619DCAC2ECA6C6D00B8A9C4 /* icon_512x512@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DCA52ECA6C6D00B8A9C4 /* icon_512x512@2x.png */; };
+		4619DCAD2ECA6C6D00B8A9C4 /* icon_512x512.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DCA42ECA6C6D00B8A9C4 /* icon_512x512.png */; };
+		4619DCAE2ECA6C6D00B8A9C4 /* icon_128x128.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DCA02ECA6C6D00B8A9C4 /* icon_128x128.png */; };
+		4619DCAF2ECA6C6D00B8A9C4 /* icon_32x32@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC9F2ECA6C6D00B8A9C4 /* icon_32x32@2x.png */; };
+		469C45862ED3975000587384 /* help in Resources */ = {isa = PBXBuildFile; fileRef = 469C45852ED3972700587384 /* help */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4619DC6F2EC7F8A100B8A9C4 /* PatchUtil.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PatchUtil.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4619DC852EC7F94E00B8A9C4 /* AboutWindow.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = AboutWindow.xib; path = /Users/Larry/Workspace/LTApplications/LTCommon/AboutWindow.xib; sourceTree = "<absolute>"; };
+		4619DC862EC7F94E00B8A9C4 /* AboutWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = AboutWindowController.h; path = /Users/Larry/Workspace/LTApplications/LTCommon/AboutWindowController.h; sourceTree = "<absolute>"; };
+		4619DC872EC7F94E00B8A9C4 /* AboutWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = AboutWindowController.m; path = /Users/Larry/Workspace/LTApplications/LTCommon/AboutWindowController.m; sourceTree = "<absolute>"; };
+		4619DC8B2EC7F97A00B8A9C4 /* Credits.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = Credits.html; sourceTree = "<group>"; };
+		4619DC972EC7FA4800B8A9C4 /* LTLog.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LTLog.h; path = ../LTCommon/LTLog.h; sourceTree = SOURCE_ROOT; };
+		4619DC982EC89F0F00B8A9C4 /* d50binsyx */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; path = d50binsyx; sourceTree = "<group>"; };
+		4619DC992EC89F0F00B8A9C4 /* jdtools */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; path = jdtools; sourceTree = "<group>"; };
+		4619DC9C2ECA6C6D00B8A9C4 /* icon_16x16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_16x16.png; sourceTree = "<group>"; };
+		4619DC9D2ECA6C6D00B8A9C4 /* icon_16x16@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_16x16@2x.png"; sourceTree = "<group>"; };
+		4619DC9E2ECA6C6D00B8A9C4 /* icon_32x32.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_32x32.png; sourceTree = "<group>"; };
+		4619DC9F2ECA6C6D00B8A9C4 /* icon_32x32@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_32x32@2x.png"; sourceTree = "<group>"; };
+		4619DCA02ECA6C6D00B8A9C4 /* icon_128x128.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_128x128.png; sourceTree = "<group>"; };
+		4619DCA12ECA6C6D00B8A9C4 /* icon_128x128@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_128x128@2x.png"; sourceTree = "<group>"; };
+		4619DCA22ECA6C6D00B8A9C4 /* icon_256x256.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_256x256.png; sourceTree = "<group>"; };
+		4619DCA32ECA6C6D00B8A9C4 /* icon_256x256@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_256x256@2x.png"; sourceTree = "<group>"; };
+		4619DCA42ECA6C6D00B8A9C4 /* icon_512x512.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_512x512.png; sourceTree = "<group>"; };
+		4619DCA52ECA6C6D00B8A9C4 /* icon_512x512@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_512x512@2x.png"; sourceTree = "<group>"; };
+		469C45462ED3889400587384 /* PatchUtil-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "PatchUtil-Info.plist"; sourceTree = "<group>"; };
+		469C45852ED3972700587384 /* help */ = {isa = PBXFileReference; lastKnownFileType = folder; path = help; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4619DC712EC7F8A100B8A9C4 /* Source */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Source;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4619DC6C2EC7F8A100B8A9C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4619DC662EC7F8A100B8A9C4 = {
+			isa = PBXGroup;
+			children = (
+				469C45462ED3889400587384 /* PatchUtil-Info.plist */,
+				4619DC712EC7F8A100B8A9C4 /* Source */,
+				4619DC842EC7F93400B8A9C4 /* Common */,
+				4619DC8A2EC7F95C00B8A9C4 /* Resources */,
+				4619DC702EC7F8A100B8A9C4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4619DC702EC7F8A100B8A9C4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4619DC6F2EC7F8A100B8A9C4 /* PatchUtil.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4619DC842EC7F93400B8A9C4 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				4619DC972EC7FA4800B8A9C4 /* LTLog.h */,
+				4619DC852EC7F94E00B8A9C4 /* AboutWindow.xib */,
+				4619DC862EC7F94E00B8A9C4 /* AboutWindowController.h */,
+				4619DC872EC7F94E00B8A9C4 /* AboutWindowController.m */,
+			);
+			name = Common;
+			path = ../LTCommon;
+			sourceTree = "<group>";
+		};
+		4619DC8A2EC7F95C00B8A9C4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				469C45852ED3972700587384 /* help */,
+				4619DC9C2ECA6C6D00B8A9C4 /* icon_16x16.png */,
+				4619DC9D2ECA6C6D00B8A9C4 /* icon_16x16@2x.png */,
+				4619DC9E2ECA6C6D00B8A9C4 /* icon_32x32.png */,
+				4619DC9F2ECA6C6D00B8A9C4 /* icon_32x32@2x.png */,
+				4619DCA02ECA6C6D00B8A9C4 /* icon_128x128.png */,
+				4619DCA12ECA6C6D00B8A9C4 /* icon_128x128@2x.png */,
+				4619DCA22ECA6C6D00B8A9C4 /* icon_256x256.png */,
+				4619DCA32ECA6C6D00B8A9C4 /* icon_256x256@2x.png */,
+				4619DCA42ECA6C6D00B8A9C4 /* icon_512x512.png */,
+				4619DCA52ECA6C6D00B8A9C4 /* icon_512x512@2x.png */,
+				4619DC982EC89F0F00B8A9C4 /* d50binsyx */,
+				4619DC992EC89F0F00B8A9C4 /* jdtools */,
+				4619DC8B2EC7F97A00B8A9C4 /* Credits.html */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4619DC6E2EC7F8A100B8A9C4 /* PatchUtil */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4619DC7E2EC7F8A200B8A9C4 /* Build configuration list for PBXNativeTarget "PatchUtil" */;
+			buildPhases = (
+				4619DC6B2EC7F8A100B8A9C4 /* Sources */,
+				4619DC6C2EC7F8A100B8A9C4 /* Frameworks */,
+				4619DC6D2EC7F8A100B8A9C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4619DC712EC7F8A100B8A9C4 /* Source */,
+			);
+			name = PatchUtil;
+			packageProductDependencies = (
+			);
+			productName = PatchUtil;
+			productReference = 4619DC6F2EC7F8A100B8A9C4 /* PatchUtil.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4619DC672EC7F8A100B8A9C4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					4619DC6E2EC7F8A100B8A9C4 = {
+						CreatedOnToolsVersion = 26.1;
+					};
+				};
+			};
+			buildConfigurationList = 4619DC6A2EC7F8A100B8A9C4 /* Build configuration list for PBXProject "PatchUtil" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4619DC662EC7F8A100B8A9C4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4619DC702EC7F8A100B8A9C4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4619DC6E2EC7F8A100B8A9C4 /* PatchUtil */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4619DC6D2EC7F8A100B8A9C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				469C45862ED3975000587384 /* help in Resources */,
+				4619DC9A2EC89F0F00B8A9C4 /* jdtools in Resources */,
+				4619DC9B2EC89F0F00B8A9C4 /* d50binsyx in Resources */,
+				4619DCA62ECA6C6D00B8A9C4 /* icon_16x16@2x.png in Resources */,
+				4619DCA72ECA6C6D00B8A9C4 /* icon_256x256.png in Resources */,
+				4619DCA82ECA6C6D00B8A9C4 /* icon_32x32.png in Resources */,
+				4619DCA92ECA6C6D00B8A9C4 /* icon_16x16.png in Resources */,
+				4619DCAA2ECA6C6D00B8A9C4 /* icon_128x128@2x.png in Resources */,
+				4619DCAB2ECA6C6D00B8A9C4 /* icon_256x256@2x.png in Resources */,
+				4619DCAC2ECA6C6D00B8A9C4 /* icon_512x512@2x.png in Resources */,
+				4619DCAD2ECA6C6D00B8A9C4 /* icon_512x512.png in Resources */,
+				4619DCAE2ECA6C6D00B8A9C4 /* icon_128x128.png in Resources */,
+				4619DCAF2ECA6C6D00B8A9C4 /* icon_32x32@2x.png in Resources */,
+				4619DC8C2EC7F97A00B8A9C4 /* Credits.html in Resources */,
+				4619DC882EC7F94E00B8A9C4 /* AboutWindow.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4619DC6B2EC7F8A100B8A9C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4619DC892EC7F94E00B8A9C4 /* AboutWindowController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4619DC7C2EC7F8A200B8A9C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 87P6MK8E3E;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		4619DC7D2EC7F8A200B8A9C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 87P6MK8E3E;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		4619DC7F2EC7F8A200B8A9C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				AUTOMATION_APPLE_EVENTS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 87P6MK8E3E;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "PatchUtil-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Larry M. Taylor. All rights reserved.";
+				INFOPLIST_KEY_NSMainNibFile = MainMenu;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.larrymtaylor.PatchUtil;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = YES;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		4619DC802EC7F8A200B8A9C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				AUTOMATION_APPLE_EVENTS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 87P6MK8E3E;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "PatchUtil-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Larry M. Taylor. All rights reserved.";
+				INFOPLIST_KEY_NSMainNibFile = MainMenu;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.larrymtaylor.PatchUtil;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = YES;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4619DC6A2EC7F8A100B8A9C4 /* Build configuration list for PBXProject "PatchUtil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4619DC7C2EC7F8A200B8A9C4 /* Debug */,
+				4619DC7D2EC7F8A200B8A9C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4619DC7E2EC7F8A200B8A9C4 /* Build configuration list for PBXNativeTarget "PatchUtil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4619DC7F2EC7F8A200B8A9C4 /* Debug */,
+				4619DC802EC7F8A200B8A9C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4619DC672EC7F8A100B8A9C4 /* Project object */;
+}

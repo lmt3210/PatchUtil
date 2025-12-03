@@ -1,0 +1,67 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/1999/REC-html401-19991224/loose.dtd">
+
+<html>
+<head>
+  <title>PatchUtil Help</title> 
+  <meta name="AppleTitle" content="PatchUtil Help">
+  <meta name="copyright"
+   content="Copyright &copy; 2025 Larry M. Taylor. All rights reserved.">
+  <meta name="AppleIcon" content="images/icon_64x64.png">
+  <meta name="description" content="PatchUtil Help.">
+  <meta http-equiv="content-type" content="text/html; charset=x-mac-roman">
+  <link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<!-- Side navigation -->
+<div class="sidenav">
+  <br /><br />
+  <br /><br />
+  <a href="index.html">Welcome</a>
+  <br /><br />
+  <a href="usage.html">Usage</a>
+  <br /><br />
+  <a href="support.html">Support</a>
+  <br /><br />
+  <a href="versions.html">Version History</a>
+  <br /><br />
+  <a href="credits.html">Credits</a>
+  <br /><br />
+</div>
+
+<!-- Page content -->
+<div class="main">
+<div class="border">
+<table border="0" cellpadding="0" cellspacing="5" summary="">
+  <tbody><tr valign="middle">
+  <td width="60" align="center" valign="middle">
+  <p><img src="images/icon_32x32.png" alt=""></p></td>
+  <td class="contents" valign="middle">
+  <h1>PatchUtil Help</h1></td></tr>
+</tbody></table>
+</div>
+
+<h2>Usage</h2>
+<p><img src="images/controls.jpg" alt=""></p>
+<br />
+Select the desired operation using the popup, then press the Select File(s) button to select the file(s) to convert, list, or verify. For all conversion operations, a directory can be selected, which will result in all files in that directory being converted. The resulting output file name(s) will have the appropriate file extension appended or replaced based on the Output File Extension selection.
+<br />
+<h4>D-50 Files</h4>
+D-50 bank files contain up to 64 patches, typically numbered A-1 to A-8 through H-1 to H-8. Bank files with a .syx file extension are SysEx (System Exclusive) files that can be transmitted to a D-50 keyboard or to a rack-mount D-550 module. They can also be imported into the D-50 software synth. The .bin files are binary formatted files used by the software synth and can be converted by PatchUtil to .syx files for loading into hardware.
+<h4>JD-800/JD-990 Files</h4>
+JD-800 and JD-990 bank files contain up to 64 patches, typically numbered I11 to I18 through I81 to I88. Bank files with a .syx extension can be transmitted to a JD-800 keyboard or JD-990 module. Files with a .mid extension are standard MIDI files that contain SysEx dumps. Files with the .bin extension can be loaded by the JD-800 software synth. Files with a .svd extension can be loaded by the JD-08 hardware sound module. Files with a .svz extension can be loaded by the ZC1 software synth available in the Zenbeats application. They can also be loaded into the FANTOM series of keyboards, and the ZENOLOGY software synth with the JD-800 model expansion.
+<br /><br />
+PatchUtil can convert between several JD-800/JD-990 file types:
+<ol>
+<li>From JD-800 SysEx dump (SYX or MID), JD-990 SysEx dump (SYX or MID), JD-800 BIN, JD-08 SVD, or ZC1 SVZ files to JD-800 or JD-990 SysEx dump (SYX) files. The output file is a JD-990 SysEx dump if the source file is a JD-800 SysEx dump, otherwise it is a JD-800 SysEx dump.</li>
+<li>From JD-800 SysEx dump (SYX or MID), JD-990 SysEx dump (SYX or MID), JD-08 SVD, or ZC1 SVZ files to JD-800 BIN files.</li>
+<li>From JD-800 SysEx dump (SYX or MID), JD-990 SysEx dump (SYX or MID), JD-800 BIN, or ZC1 SVZ files to JD-08 SVD files. The output file will be named JD08Backup.svd so that the JD-08 can find it. There must be a valid, existing JD-08 backup file named JD08Backup.svd located in the same directory as the input file, which will be overwritten.</li>
+<li>From JD-800 SysEx dump (SYX or MID), JD-990 SysEx dump (SYX or MID), JD-800 BIN, or JD-08 SVD files to ZC1 SVZ files.</li>
+</ol>
+<br />
+PatchUtil can list the patches in all JD-800/JD-990 file types, and will include all patch or special setup parameters if verbose is selected. It can also verify the checksum of a JD-800/JD-990 SySex dump file.
+<br /><br />
+</div>
+</body>
+</html>
