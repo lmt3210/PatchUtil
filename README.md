@@ -1,4 +1,5 @@
 ![Icon](https://www.larrymtaylor.com/images/putil.png)  
+
 # PatchUtil
 
 ## Description
@@ -6,6 +7,9 @@
 PatchUtil converts Roland D-50 and JD-800 patch bank files between the various formats used by the hardware and software instruments. PatchUtil can also list patches in a bank file and verify SysEx files.
 
 ## Dependencies
+
+**PatchUtil must be compiled with Xcode version 16.x or earlier.** Compiling with Xcode version 26.x will force Liquid Glass "compatibility" and will make the UI difficult to read when running on macOS Tahoe.
+
 PatchUtil requires [LTCommon](https://github.com/lmt3210/LTCommon).
 
 ## Credits
@@ -122,7 +126,7 @@ and, 2) indents are four spaces.
 The code in this repository is licensed under the MIT license unless
 otherwise noted within specific files.
 
-Copyright &copy; 2025 Larry M. Taylor <software@larrymtaylor.com>
+Copyright &copy; 2025-2026 Larry M. Taylor <software@larrymtaylor.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
