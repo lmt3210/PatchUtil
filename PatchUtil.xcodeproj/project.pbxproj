@@ -9,7 +9,6 @@
 /* Begin PBXBuildFile section */
 		4619DC882EC7F94E00B8A9C4 /* AboutWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC852EC7F94E00B8A9C4 /* AboutWindow.xib */; };
 		4619DC892EC7F94E00B8A9C4 /* AboutWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 4619DC872EC7F94E00B8A9C4 /* AboutWindowController.m */; };
-		4619DC8C2EC7F97A00B8A9C4 /* Credits.html in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC8B2EC7F97A00B8A9C4 /* Credits.html */; };
 		4619DC9A2EC89F0F00B8A9C4 /* jdtools in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC992EC89F0F00B8A9C4 /* jdtools */; };
 		4619DC9B2EC89F0F00B8A9C4 /* d50binsyx in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC982EC89F0F00B8A9C4 /* d50binsyx */; };
 		4619DCA62ECA6C6D00B8A9C4 /* icon_16x16@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC9D2ECA6C6D00B8A9C4 /* icon_16x16@2x.png */; };
@@ -22,6 +21,7 @@
 		4619DCAD2ECA6C6D00B8A9C4 /* icon_512x512.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DCA42ECA6C6D00B8A9C4 /* icon_512x512.png */; };
 		4619DCAE2ECA6C6D00B8A9C4 /* icon_128x128.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DCA02ECA6C6D00B8A9C4 /* icon_128x128.png */; };
 		4619DCAF2ECA6C6D00B8A9C4 /* icon_32x32@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4619DC9F2ECA6C6D00B8A9C4 /* icon_32x32@2x.png */; };
+		468A26FA2F7959DE00248BC1 /* Credits.txt in Resources */ = {isa = PBXBuildFile; fileRef = 468A26F92F7959DE00248BC1 /* Credits.txt */; };
 		469C45862ED3975000587384 /* help in Resources */ = {isa = PBXBuildFile; fileRef = 469C45852ED3972700587384 /* help */; };
 		469C469C2EE449F600587384 /* LTPopup.xib in Resources */ = {isa = PBXBuildFile; fileRef = 469C46992EE449F600587384 /* LTPopup.xib */; };
 		469C469D2EE449F600587384 /* LTPopup.m in Sources */ = {isa = PBXBuildFile; fileRef = 469C46982EE449F600587384 /* LTPopup.m */; };
@@ -33,7 +33,6 @@
 		4619DC852EC7F94E00B8A9C4 /* AboutWindow.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = AboutWindow.xib; path = /Users/Larry/Workspace/LTApplications/LTCommon/AboutWindow.xib; sourceTree = "<absolute>"; };
 		4619DC862EC7F94E00B8A9C4 /* AboutWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = AboutWindowController.h; path = /Users/Larry/Workspace/LTApplications/LTCommon/AboutWindowController.h; sourceTree = "<absolute>"; };
 		4619DC872EC7F94E00B8A9C4 /* AboutWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = AboutWindowController.m; path = /Users/Larry/Workspace/LTApplications/LTCommon/AboutWindowController.m; sourceTree = "<absolute>"; };
-		4619DC8B2EC7F97A00B8A9C4 /* Credits.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = Credits.html; sourceTree = "<group>"; };
 		4619DC972EC7FA4800B8A9C4 /* LTLog.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LTLog.h; path = ../LTCommon/LTLog.h; sourceTree = SOURCE_ROOT; };
 		4619DC982EC89F0F00B8A9C4 /* d50binsyx */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; path = d50binsyx; sourceTree = "<group>"; };
 		4619DC992EC89F0F00B8A9C4 /* jdtools */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; path = jdtools; sourceTree = "<group>"; };
@@ -47,6 +46,7 @@
 		4619DCA32ECA6C6D00B8A9C4 /* icon_256x256@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_256x256@2x.png"; sourceTree = "<group>"; };
 		4619DCA42ECA6C6D00B8A9C4 /* icon_512x512.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_512x512.png; sourceTree = "<group>"; };
 		4619DCA52ECA6C6D00B8A9C4 /* icon_512x512@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_512x512@2x.png"; sourceTree = "<group>"; };
+		468A26F92F7959DE00248BC1 /* Credits.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Credits.txt; sourceTree = "<group>"; };
 		469C45462ED3889400587384 /* PatchUtil-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "PatchUtil-Info.plist"; sourceTree = "<group>"; };
 		469C45852ED3972700587384 /* help */ = {isa = PBXFileReference; lastKnownFileType = folder; path = help; sourceTree = "<group>"; };
 		469C46972EE449F600587384 /* LTPopup.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LTPopup.h; sourceTree = "<group>"; };
@@ -114,6 +114,7 @@
 		4619DC8A2EC7F95C00B8A9C4 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				468A26F92F7959DE00248BC1 /* Credits.txt */,
 				469C45852ED3972700587384 /* help */,
 				4619DC9C2ECA6C6D00B8A9C4 /* icon_16x16.png */,
 				4619DC9D2ECA6C6D00B8A9C4 /* icon_16x16@2x.png */,
@@ -127,7 +128,6 @@
 				4619DCA52ECA6C6D00B8A9C4 /* icon_512x512@2x.png */,
 				4619DC982EC89F0F00B8A9C4 /* d50binsyx */,
 				4619DC992EC89F0F00B8A9C4 /* jdtools */,
-				4619DC8B2EC7F97A00B8A9C4 /* Credits.html */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -196,6 +196,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				469C45862ED3975000587384 /* help in Resources */,
+				468A26FA2F7959DE00248BC1 /* Credits.txt in Resources */,
 				4619DC9A2EC89F0F00B8A9C4 /* jdtools in Resources */,
 				4619DC9B2EC89F0F00B8A9C4 /* d50binsyx in Resources */,
 				4619DCA62ECA6C6D00B8A9C4 /* icon_16x16@2x.png in Resources */,
@@ -208,7 +209,6 @@
 				4619DCAD2ECA6C6D00B8A9C4 /* icon_512x512.png in Resources */,
 				4619DCAE2ECA6C6D00B8A9C4 /* icon_128x128.png in Resources */,
 				4619DCAF2ECA6C6D00B8A9C4 /* icon_32x32@2x.png in Resources */,
-				4619DC8C2EC7F97A00B8A9C4 /* Credits.html in Resources */,
 				469C469C2EE449F600587384 /* LTPopup.xib in Resources */,
 				4619DC882EC7F94E00B8A9C4 /* AboutWindow.xib in Resources */,
 			);
@@ -355,7 +355,7 @@
 				AUTOMATION_APPLE_EVENTS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -376,7 +376,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 10.13;
-				MARKETING_VERSION = 1.1.2;
+				MARKETING_VERSION = 1.1.3;
 				ONLY_ACTIVE_ARCH = NO;
 				PRODUCT_BUNDLE_IDENTIFIER = com.larrymtaylor.PatchUtil;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -400,7 +400,7 @@
 				AUTOMATION_APPLE_EVENTS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -421,7 +421,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 10.13;
-				MARKETING_VERSION = 1.1.2;
+				MARKETING_VERSION = 1.1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.larrymtaylor.PatchUtil;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;

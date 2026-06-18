@@ -1,0 +1,6 @@
+<center>Please visit <u>www.larrymtaylor.com/software</u> for updates and information.</center>
+https://www.larrymtaylor.com/software.php
+<center>D-50 file conversion software based on <u>D50SysexBinConverter</u>.</center>
+https://github.com/wonst719/D50SysexBinConverter
+<center>JD-800 file conversion software from <u>JDTools</u>.</center>
+https://github.com/sagamusix/JDTools
