@@ -78,41 +78,42 @@
     switch (mMode)
     {
         case D50_SYSEX_TO_BIN:
-            [extensions addObject:@"syx"];
+            [extensions addObjectsFromArray:@[@"syx", @"SYX"]];
             break;
         case JD800_SYSEX_TO_BIN:
         case JD800_SYSEX_TO_SVD:
         case JD800_SYSEX_TO_SVZ:
         case JD800_SYSEX_TO_JD990_SYSEX:
-            [extensions addObjectsFromArray:@[@"syx", @"mid"]];
+            [extensions addObjectsFromArray:@[@"syx", @"SYX", @"mid", @"MID"]];
             break;
         case D50_BIN_TO_SYSEX:
         case JD800_BIN_TO_SYSEX:
         case JD800_BIN_TO_SVD:
         case JD800_BIN_TO_SVZ:
-            [extensions addObject:@"bin"];
+            [extensions addObjectsFromArray:@[@"bin", @"BIN"]];
             break;
         case JD800_SVD_TO_SYSEX:
         case JD800_SVD_TO_BIN:
         case JD800_SVD_TO_SVZ:
-            [extensions addObject:@"svd"];
+            [extensions addObjectsFromArray:@[@"svd", @"SVD"]];
             break;
         case JD800_SVZ_TO_SYSEX:
         case JD800_SVZ_TO_BIN:
         case JD800_SVZ_TO_SVD:
-            [extensions addObject:@"svz"];
+            [extensions addObjectsFromArray:@[@"svz", @"SVZ"]];
             break;
         case D50_LIST:
-            [extensions addObjectsFromArray:@[@"syx", @"bin"]];
+            [extensions addObjectsFromArray:@[@"syx", @"SYX", @"bin", @"BIN"]];
             allowDir = NO;
             break;
         case JD800_LIST:
         case JD800_LIST_VERBOSE:
-            [extensions addObjectsFromArray:@[@"syx", @"bin", @"svd", @"svz"]];
+            [extensions addObjectsFromArray:@[@"syx", @"SYX", @"bin", @"BIN",
+                                              @"svd", @"SVD", @"svz", @"SVZ"]];
             allowDir = NO;
             break;
         case JD800_VERIFY:
-            [extensions addObject:@"syx"];
+            [extensions addObjectsFromArray:@[@"syx", @"SYX"]];
             allowDir = NO;
             break;
     }
